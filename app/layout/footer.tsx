@@ -67,6 +67,15 @@ export default function Footer() {
 
 
           </p>
+          <p className="text-white/80 mb-4">
+            81 cô giang, cầu kiệu, hồ chí minh
+
+
+          </p>
+          <p className="text-white/80 mb-4">
+            ct2 phước hải, tố hữu , nam nha trang, khánh hoà
+
+          </p>
 
           <p className="text-white/80 mb-6">
             Hotline: 096 126 98 58

@@ -78,13 +78,13 @@ export default function RegisterSection() {
           <div className="relative md:w-1/2 h-[320px] md:h-auto">
 
             <img
-              src="./BMT_0231.jpeg"
+              src="./form.jpg"
               alt="students"
               className="w-full h-full object-cover"
             />
 
             {/* overlay */}
-            <div className="absolute inset-0 bg-black/20 flex items-end p-8 text-white">
+            <div className="absolute inset-0 bg-black/10 flex items-end p-8 text-white">
               <div className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20">
                 <p className="text-lg italic font-semibold">
                   "Bạn không cần thay đổi gương mặt—chỉ cần thay đổi màu"

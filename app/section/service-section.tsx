@@ -22,7 +22,7 @@ export default function ServicesSection() {
             <div className="space-y-4 pt-12">
               <div className="h-64 rounded-3xl overflow-hidden shadow-xl relative">
                 <Image
-                  src="/2A2FFA2F-D149-4E3F-88E6-94D586A5B46F_1_105_c.jpeg"
+                  src="/service1.jpg"
                   alt="Color Analysis"
                   fill
                   className="object-cover"
@@ -45,9 +45,9 @@ export default function ServicesSection() {
 
               <div className="h-64 rounded-3xl overflow-hidden shadow-xl relative">
                 <img
-                  src="./IMG_9277.jpeg"
+                  src="./service2.jpg"
                   alt="Color Swatches"
-                  
+
                   className="object-cover w-full h-full"
                 />
               </div>
@@ -58,39 +58,39 @@ export default function ServicesSection() {
         {/* RIGHT CONTENT */}
         <div>
           <h2 className="text-4xl font-bold mb-6 leading-tight">
-              Tư vấn màu sắc cá nhân tại Sắc Việt giúp bạn:
+            Tư vấn màu sắc cá nhân tại Sắc Việt giúp bạn:
           </h2>
 
           <div className="space-y-8">
 
             {/* PERSONAL COLOR */}
             <div>
-                     <img
-                  src="./97E22210-5544-4816-BAF9-2B337E72C379_1_105_c.jpeg"
-                  alt="Color Swatches"
-                  
-                  className="object-cover sm:hidden w-[100%] h-[250px] object-top rounded-2xl mb-6"
-                />
+              <img
+                src="./tuvan1.jpg"
+                alt="Color Swatches"
+
+                className="object-cover sm:hidden w-[100%] h-[250px] rounded-2xl mb-6"
+              />
               <h4 className="font-bold text-xl text-primary mb-2 flex items-center gap-2">
                 <MdOutlinePalette />
-              Tư vấn màu sắc cá nhân
+                Tư vấn màu sắc cá nhân
               </h4>
 
               <ul className="space-y-2 text-on-surface-variant">
-  <li><span className="text-primary">✔</span> Xác định bảng màu phù hợp nhất với tông da & hình ảnh</li>
-  <li><span className="text-primary">✔</span> Biết màu quần áo giúp sáng da và trẻ hơn</li>
-  <li><span className="text-primary">✔</span> Phân tích tông makeup, sản phẩm phù hợp</li>
-</ul>
+                <li><span className="text-primary">✔</span> Xác định bảng màu phù hợp nhất với tông da & hình ảnh</li>
+                <li><span className="text-primary">✔</span> Biết màu quần áo giúp sáng da và trẻ hơn</li>
+                <li><span className="text-primary">✔</span> Phân tích tông makeup, sản phẩm phù hợp</li>
+              </ul>
             </div>
 
             {/* IMAGE CONSULTING */}
             <div>
-                 <img
-                  src="./ABB4C346-0229-486E-ABC1-8CCE060DE49C.jpeg"
-                  alt="Color Swatches"
-                  
-                  className="object-cover sm:hidden w-[100%] h-[250px] rounded-2xl mb-6"
-                />
+              <img
+                src="./tuvan2.jpg"
+                alt="Color Swatches"
+
+                className="object-cover sm:hidden w-[100%] h-[250px] rounded-2xl mb-6"
+              />
               <h4 className="font-bold text-xl text-primary mb-2 flex items-center gap-2">
                 <MdFaceRetouchingNatural />
                 Tư vấn hình ảnh cá nhân
@@ -105,12 +105,12 @@ export default function ServicesSection() {
 
             {/* REAL EXPERIENCE */}
             <div>
-                 <img
-                  src="./69CAEA43-9F41-4C5A-9A21-BFC596C84647_1_105_c.jpeg"
-                  alt="Color Swatches"
-                  
-                  className="object-contain sm:hidden w-[100%] rounded-2xl mb-6"
-                />
+              <img
+                src="./69CAEA43-9F41-4C5A-9A21-BFC596C84647_1_105_c.jpeg"
+                alt="Color Swatches"
+
+                className="object-contain sm:hidden w-[100%] rounded-2xl mb-6"
+              />
               <h4 className="font-bold text-xl text-primary mb-2 flex items-center gap-2">
                 <MdOutlineAnalytics />
                 Trải Nghiệm & Ứng Dụng Thực Tế

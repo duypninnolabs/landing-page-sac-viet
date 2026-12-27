@@ -53,7 +53,7 @@ export default function HeroSection() {
           <div className="absolute -top-6 -right-6 w-full h-full bg-primary/10 rounded-[3rem]" />
 
           <img
-            src="./ABB4C346-0229-486E-ABC1-8CCE060DE49C.jpeg"
+            src="./banner1.jpg"
             alt="Personal Color Analysis"
             width={600}
             height={800}

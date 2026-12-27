@@ -11,12 +11,12 @@ export default function ExpertAuthSection() {
   return (
     <section className="py-24">
       <div className="max-w-7xl mx-auto px-8 flex flex-col md:flex-row gap-16 items-center">
-        
+
         {/* IMAGE */}
         <div className="w-full md:w-1/2">
           <div className="relative rounded-[3rem] overflow-hidden shadow-2xl">
             <img
-              src="./IMG_5152.jpeg"
+              src="./doingu.jpg"
               alt="Chuyên gia Personal Color Sắc Việt"
               className="w-full object-cover h-full"
             //   priority
@@ -59,14 +59,14 @@ export default function ExpertAuthSection() {
             </Feature>
 
             <Feature Icon={MdOutlineAutoFixHigh}>
-               Mang đến trải nghiệm 100% cá nhân hóa cho khách hàng Việt
+              Mang đến trải nghiệm 100% cá nhân hóa cho khách hàng Việt
             </Feature>
 
 
           </div>
 
           <p className="text-on-surface-variant mb-6 leading-relaxed">
-           Sắc Việt tự hào sở hữu đội ngũ chuyên gia phủ sóng đa khu vực tại Hàn Quốc (Seoul, Busan…) và Việt Nam (Hà Nội, Đà Nẵng, Nha Trang…)
+            Sắc Việt tự hào sở hữu đội ngũ chuyên gia phủ sóng đa khu vực tại Hàn Quốc (Seoul, Busan…) và Việt Nam (Hà Nội, Đà Nẵng, Nha Trang…)
 
           </p>
 

@@ -46,13 +46,13 @@ export default function FaqSection() {
               <h2 className="text-3xl md:text-4xl font-bold mb-4">
                 Câu Hỏi Thường Gặp
               </h2>
-          <div className="h-1 w-24 bg-primary rounded-full" />
+              <div className="h-1 w-24 bg-primary rounded-full" />
 
-             
+
               <img
-                src="./6811333F-E9AC-41FB-9632-A0DF11D62A05_1_105_c.jpeg"
+                src="./faq.jpg"
                 alt="consultation"
-                className="mt-8 w-full h-64 object-cover rounded-[30px] shadow-sm"
+                className="mt-8 w-full h-[500px] object-cover rounded-[30px] shadow-sm"
               />
 
             </div>

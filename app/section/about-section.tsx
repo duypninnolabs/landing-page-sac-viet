@@ -29,16 +29,16 @@ export default function AboutSection() {
                 text="Phân tích dành riêng cho gương mặt & tone da người Việt"
               />
 
-             <Item
-  text={
-    <>
-      Hệ thống thẻ màu da được nghiên cứu từ năm 1996{" "}
-      <span className="text-primary font-semibold">
-        (Tổng kết từ 20.000+ khách hàng Hàn Quốc và hơn 5.000+ khách hàng Việt Nam)
-      </span>
-    </>
-  }
-/>
+              <Item
+                text={
+                  <>
+                    Hệ thống thẻ màu da được nghiên cứu từ năm 1996{" "}
+                    <span className="text-primary font-semibold">
+                      (Tổng kết từ 20.000+ khách hàng Hàn Quốc và hơn 5.000+ khách hàng Việt Nam)
+                    </span>
+                  </>
+                }
+              />
               <Item
                 text="Tư vấn thực tế, dễ áp dụng ngay"
               />
@@ -65,7 +65,7 @@ export default function AboutSection() {
 
             <div className="rounded-[3rem] overflow-hidden shadow-[0_30px_80px_rgba(0,0,0,0.12)] rotate-2 hover:rotate-0 transition duration-500">
               <img
-                src="./IMG_3388.JPG"
+                src="./customer.jpg"
                 alt="Khách hàng Sắc Việt"
                 width={600}
                 height={800}

@@ -11,7 +11,7 @@ export default function ProcessSection() {
       title: "Phân tích tổng quan",
       desc: "Đánh giá tone da, sắc tố, khí chất và phong cách hiện tại để xác định nền tảng hình ảnh cá nhân.",
       image:
-        "./IMG_9277.jpeg",
+        "./pttq.jpg",
     },
     {
       Icon: MdVerified,
@@ -19,7 +19,7 @@ export default function ProcessSection() {
       title: "Test màu Draping",
       desc: "Trực tiếp trải nghiệm với hệ thống vải màu draping chuẩn Hàn dưới ánh sáng tiêu chuẩn để tìm bảng màu đẹp nhất.",
       image:
-        "./IMG_5541.JPG",
+        "./pttq2.jpg",
     },
     {
       Icon: MdPsychology,
@@ -27,7 +27,7 @@ export default function ProcessSection() {
       title: "Ứng dụng thực tế",
       desc: "Tư vấn quần áo, son môi, makeup, màu tóc, phụ kiện và định hướng hình ảnh cá nhân phù hợp nhất.",
       image:
-        "./1191B479-7A2D-4FC8-A8D0-79BDE45C3052_1_201_a.jpeg",
+        "./pttq3.jpg",
     },
     {
       Icon: MdAutoAwesome,
@@ -35,7 +35,7 @@ export default function ProcessSection() {
       title: "Nhận giải pháp cá nhân hóa",
       desc: "Nhận bảng màu cá nhân, tài liệu hướng dẫn phối đồ lâu dài và checklist mỹ phẩm tối ưu để áp dụng ngay.",
       image:
-        "./1.png",
+        "./pttq4.jpg",
     },
   ];
 
@@ -70,9 +70,8 @@ export default function ProcessSection() {
             return (
               <div
                 key={index}
-                className={`flex flex-col md:flex-row items-center gap-14 ${
-                  isReversed ? "md:flex-row-reverse" : ""
-                }`}
+                className={`flex flex-col md:flex-row items-center gap-14 ${isReversed ? "md:flex-row-reverse" : ""
+                  }`}
               >
                 {/* IMAGE */}
                 <div className="flex-1 w-full">
@@ -104,7 +103,7 @@ export default function ProcessSection() {
                     {step.desc}
                   </p>
 
-            
+
                 </div>
               </div>
             );
@@ -126,12 +125,12 @@ export default function ProcessSection() {
               nổi bật tự nhiên, sang trọng và cuốn hút hơn mỗi ngày.
             </p>
 
-       <Link
-            href="https://www.fresha.com/vi/a/sac-viet-personal-color-ha-noi-van-mieu-quoc-tu-giam-18a-pho-ngo-tat-to-snghrt49?pId=2808945"
-            target="_blank"
-        
-        
-        className="px-8 block w-[100%] sm:w-[250px] mx-auto animate-zoom py-4 rounded-full bg-multi-gradient cursor-pointer  text-white font-semibold shadow-lg hover:scale-105 transition">
+            <Link
+              href="https://www.fresha.com/vi/a/sac-viet-personal-color-ha-noi-van-mieu-quoc-tu-giam-18a-pho-ngo-tat-to-snghrt49?pId=2808945"
+              target="_blank"
+
+
+              className="px-8 block w-[100%] sm:w-[250px] mx-auto animate-zoom py-4 rounded-full bg-multi-gradient cursor-pointer  text-white font-semibold shadow-lg hover:scale-105 transition">
               Đăng lịch ngay
             </Link>
 
