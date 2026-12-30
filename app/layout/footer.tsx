@@ -72,7 +72,7 @@ export default function Footer() {
 
 
           </p>
-          <p className="text-white/80 mb-4">
+          <p className="text-white/80 mb-4 capitalize">
             ct2 phước hải, tố hữu , nam nha trang, khánh hoà
 
           </p>
