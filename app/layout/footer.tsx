@@ -58,16 +58,16 @@ export default function Footer() {
 
         {/* CONTACT */}
         <div>
-          <h4 className="font-bold mb-5 text-lg">
+          <h4 className="font-bold mb-5 text-lg capitalize">
             Studio Sắc Việt
           </h4>
 
-          <p className="text-white/80 mb-4">
+          <p className="text-white/80 mb-4 capitalize">
             340 Đê la Thành, Ô Chợ Dừa, Hà Nội
 
 
           </p>
-          <p className="text-white/80 mb-4">
+          <p className="text-white/80 mb-4 capitalize">
             81 cô giang, cầu kiệu, hồ chí minh
 
 
@@ -81,7 +81,7 @@ export default function Footer() {
             Hotline: 096 126 98 58
           </p>
           <p className="text-white/80 mb-6">
-            Email: sacvietatelier@gmail.com
+            Email: sacvietpc@gmail.com
           </p>
 
 

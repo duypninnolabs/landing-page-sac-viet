@@ -13,23 +13,32 @@ export default function ExpertAuthSection() {
       <div className="max-w-7xl mx-auto px-8 flex flex-col md:flex-row gap-16 items-center">
 
         {/* IMAGE */}
+        {/* IMAGE */}
         <div className="w-full md:w-1/2">
-          <div className="relative rounded-[3rem] overflow-hidden shadow-2xl">
+          <div className="relative">
+
             <img
-              src="./doingu.jpg"
+              src="/doingu.jpg"
               alt="Chuyên gia Personal Color Sắc Việt"
-              className="w-full object-cover h-full"
-            //   priority
+              className="w-full h-auto object-cover rounded-[3rem] shadow-2xl"
             />
 
-            <div className="absolute bottom-6 left-6 bg-white/90 backdrop-blur p-4 rounded-3xl shadow-lg">
-              <p className="text-multi-color font-bold text-lg">
+            <div className="
+      mt-4 p-4
+      bg-white/90 backdrop-blur
+      rounded-3xl shadow-lg
+      text-center md:text-left
+      md:absolute md:bottom-6 md:left-6 md:mt-0
+    ">
+              <p className="text-multi-color font-bold text-base md:text-lg">
                 Chuyên gia chứng nhận Hàn Quốc
               </p>
+
               <p className="text-xs text-on-surface-variant">
                 Đào tạo & cấp bằng quốc tế
               </p>
             </div>
+
           </div>
         </div>
 

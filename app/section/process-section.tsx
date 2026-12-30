@@ -126,7 +126,7 @@ export default function ProcessSection() {
             </p>
 
             <Link
-              href="https://www.fresha.com/vi/a/sac-viet-personal-color-ha-noi-van-mieu-quoc-tu-giam-18a-pho-ngo-tat-to-snghrt49?pId=2808945"
+              href="https://lunea.dovia.id.vn/sac-viet"
               target="_blank"
 
 
